@@ -1,0 +1,6 @@
+{
+  "name": "LIBRIX",
+  "description": "Advanced College Library Management System with PostgreSQL persistence, role-based access, and QR code circulation.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
